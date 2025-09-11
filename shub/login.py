@@ -50,7 +50,6 @@ def _find_cfg_key():
 def _read_scrapy_cfg_key():
     try:
         from scrapy.utils.conf import get_config
-        cfg = get_config()
 
         if cfg.has_section('deploy'):
             deploy = dict(cfg.items('deploy'))
